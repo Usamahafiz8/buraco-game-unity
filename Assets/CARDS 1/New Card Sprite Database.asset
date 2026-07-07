@@ -1,0 +1,173 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3cc15b3e1ec2bf04280a0f19ecb193c2, type: 3}
+  m_Name: New Card Sprite Database
+  m_EditorClassIdentifier: Assembly-CSharp::Buraco.CardSpriteDatabase
+  backSprite: {fileID: 21300000, guid: 83791ee62a29fb347a7dbe6d47d1c035, type: 3}
+  jokerSprite: {fileID: 21300000, guid: 5760bf26e92c7fd49bad99d62dfc7e8f, type: 3}
+  entries:
+  - suit: 0
+    rank: 1
+    sprite: {fileID: 21300000, guid: 95b6de2f44cca48478043eee021d4dab, type: 3}
+  - suit: 0
+    rank: 2
+    sprite: {fileID: 21300000, guid: 479a39627199abd4a9a98bff7dca78d6, type: 3}
+  - suit: 0
+    rank: 3
+    sprite: {fileID: 21300000, guid: 3987ab039dd235e46bb50712895a1f08, type: 3}
+  - suit: 0
+    rank: 4
+    sprite: {fileID: 21300000, guid: c4de26f2e55e39f43992984caacd8db2, type: 3}
+  - suit: 0
+    rank: 5
+    sprite: {fileID: 21300000, guid: 67dabfa642f5ae948a15c70eab576d76, type: 3}
+  - suit: 0
+    rank: 6
+    sprite: {fileID: 21300000, guid: 1e5bcb62ac971e747a791461ecafbb75, type: 3}
+  - suit: 0
+    rank: 7
+    sprite: {fileID: 21300000, guid: 4e87a01f2be5a5244b25e789b775afbf, type: 3}
+  - suit: 0
+    rank: 8
+    sprite: {fileID: 21300000, guid: 5c4526163fa50b8428cbe35e54e51065, type: 3}
+  - suit: 0
+    rank: 9
+    sprite: {fileID: 21300000, guid: 515b6f7c8e573f842b63847e347ace69, type: 3}
+  - suit: 0
+    rank: 10
+    sprite: {fileID: 21300000, guid: 9cc918fa568672b4ca7113bbc864f452, type: 3}
+  - suit: 0
+    rank: 11
+    sprite: {fileID: 21300000, guid: 98740c50fb9775748ba8c65a2467c7e6, type: 3}
+  - suit: 0
+    rank: 12
+    sprite: {fileID: 21300000, guid: e3222358a4d7d064d9f9103f9e08f842, type: 3}
+  - suit: 0
+    rank: 13
+    sprite: {fileID: 21300000, guid: 60dbaec6b56971e4da93aa2da07198de, type: 3}
+  - suit: 3
+    rank: 1
+    sprite: {fileID: 21300000, guid: eb54a1adc679b3243a54d5599a7acac4, type: 3}
+  - suit: 3
+    rank: 2
+    sprite: {fileID: 21300000, guid: 9ea317801d4a0fe4d8abb306bc8da858, type: 3}
+  - suit: 3
+    rank: 3
+    sprite: {fileID: 21300000, guid: 55bbb0d1a33e74f41ac66ae215560c68, type: 3}
+  - suit: 3
+    rank: 4
+    sprite: {fileID: 21300000, guid: 1d3d528ea37dc484793dfbd3fd860d1d, type: 3}
+  - suit: 3
+    rank: 5
+    sprite: {fileID: 21300000, guid: 86ffaaaef0480a241a4a215e62e4992e, type: 3}
+  - suit: 3
+    rank: 6
+    sprite: {fileID: 21300000, guid: 374d528c3890de542b385589f1e540c1, type: 3}
+  - suit: 3
+    rank: 7
+    sprite: {fileID: 21300000, guid: b6d81b0939d86754ab6eb06faa8bfcf5, type: 3}
+  - suit: 3
+    rank: 8
+    sprite: {fileID: 21300000, guid: 7e2e670079431e84d9d504e87de3792f, type: 3}
+  - suit: 3
+    rank: 9
+    sprite: {fileID: 21300000, guid: bbb2810e8fb90d54e9ab0988d2dff275, type: 3}
+  - suit: 3
+    rank: 10
+    sprite: {fileID: 21300000, guid: 535a80d075bb7c641b95f59d220f0604, type: 3}
+  - suit: 3
+    rank: 11
+    sprite: {fileID: 21300000, guid: 6f20197b404cfba448832aec1c6d9f82, type: 3}
+  - suit: 3
+    rank: 12
+    sprite: {fileID: 21300000, guid: c4c45a0410493cd408281cd25ed82bcf, type: 3}
+  - suit: 3
+    rank: 13
+    sprite: {fileID: 21300000, guid: 21aded6df36664244a1e4fe1dc656687, type: 3}
+  - suit: 1
+    rank: 1
+    sprite: {fileID: 21300000, guid: 1f15a1219875224428c6b50aa605802c, type: 3}
+  - suit: 1
+    rank: 2
+    sprite: {fileID: 21300000, guid: 7d91bf884a8888b418c2c1d23783e10a, type: 3}
+  - suit: 1
+    rank: 3
+    sprite: {fileID: 21300000, guid: b0cc0c4bed488024192bc7361af5663e, type: 3}
+  - suit: 1
+    rank: 4
+    sprite: {fileID: 21300000, guid: 9f5f52e922bcbb942988acdf4cb61d35, type: 3}
+  - suit: 1
+    rank: 5
+    sprite: {fileID: 21300000, guid: 64d6d7c1c98d54c41bbc82ad08372647, type: 3}
+  - suit: 1
+    rank: 6
+    sprite: {fileID: 21300000, guid: ba5fdcc93e026b343a83a2993f802329, type: 3}
+  - suit: 1
+    rank: 7
+    sprite: {fileID: 21300000, guid: eb9791f230819744b9a42598de64285c, type: 3}
+  - suit: 1
+    rank: 8
+    sprite: {fileID: 21300000, guid: cfbb8fd9639d1c947b9e0306fdcab479, type: 3}
+  - suit: 1
+    rank: 9
+    sprite: {fileID: 21300000, guid: 375eff0ab1d54d24fa29875b4730551c, type: 3}
+  - suit: 1
+    rank: 10
+    sprite: {fileID: 21300000, guid: a160c09e5b13b8c43909476f9cd59826, type: 3}
+  - suit: 1
+    rank: 11
+    sprite: {fileID: 21300000, guid: ae1821844240da24fa62087e467c703f, type: 3}
+  - suit: 1
+    rank: 12
+    sprite: {fileID: 21300000, guid: bfc44ec6dbf408748a54aea15f7947f6, type: 3}
+  - suit: 1
+    rank: 13
+    sprite: {fileID: 21300000, guid: 66b353c2bded50d438cb68dcf43ddecf, type: 3}
+  - suit: 2
+    rank: 1
+    sprite: {fileID: 21300000, guid: e0a5e244b1a268244abf4e483816aa8c, type: 3}
+  - suit: 2
+    rank: 2
+    sprite: {fileID: 21300000, guid: d5909ae3c328fac4895702e687f52bb8, type: 3}
+  - suit: 2
+    rank: 3
+    sprite: {fileID: 21300000, guid: 3f59cf61fdbb28a4280bf1f749b42d97, type: 3}
+  - suit: 2
+    rank: 4
+    sprite: {fileID: 21300000, guid: 4d88f9fdd3103944b93017f88f9a5e72, type: 3}
+  - suit: 2
+    rank: 5
+    sprite: {fileID: 21300000, guid: 3be5f42a105bc084c80114aa7f7d712f, type: 3}
+  - suit: 2
+    rank: 6
+    sprite: {fileID: 21300000, guid: afb6962faf41eed499f490e2a3515abd, type: 3}
+  - suit: 2
+    rank: 7
+    sprite: {fileID: 21300000, guid: 2bf3dfbb615357e4898a0a415d317783, type: 3}
+  - suit: 2
+    rank: 8
+    sprite: {fileID: 21300000, guid: 81b0f67f7729985418434170a04cd2fd, type: 3}
+  - suit: 2
+    rank: 9
+    sprite: {fileID: 21300000, guid: a1294f56480d7b44daf5f3dc62500119, type: 3}
+  - suit: 2
+    rank: 10
+    sprite: {fileID: 21300000, guid: 466e045acfa8d134c823cc8bbcbc872e, type: 3}
+  - suit: 2
+    rank: 11
+    sprite: {fileID: 21300000, guid: a85afb666cfce7a45b7cb46cd531c6ac, type: 3}
+  - suit: 2
+    rank: 12
+    sprite: {fileID: 21300000, guid: abd25718244b9ce4ca7776fefbb87dff, type: 3}
+  - suit: 2
+    rank: 13
+    sprite: {fileID: 21300000, guid: 332035bb38945804ea31f1beb94610c1, type: 3}

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 353f50d2ed6cd411c845dd0689f866f6
+timeCreated: 1456793987
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 57193
+  packageName: Device Console
+  packageVersion: 1.0
+  assetPath: Assets/DeviceConsole/Documentation/DeviceConsole_Documentation.pdf
+  uploadId: 105553

@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<dependencies>
+  <!-- See https://github.com/googlesamples/unity-jar-resolver#usage for
+    how to configure dependencies -->
+  <androidPackages>
+    <androidPackage spec="com.google.android.gms:play-services-auth:16+">
+      <androidSdkPackageIds>
+        <androidSdkPackageId>extra-google-m2repository</androidSdkPackageId>
+      </androidSdkPackageIds>
+    </androidPackage>
+  </androidPackages>
+
+  <!-- iOS Cocoapod dependencies can be specified by each iosPod element. -->
+  <iosPods>
+    <!--
+      IMPORTANT: pin to the 4.x line.
+      The .mm/.h files under Assets/Plugins/iOS/GoogleSignIn use the old SDK API
+      (GIDSignInDelegate, GIDSignInUIDelegate, clientID/delegate/uiDelegate
+      properties, handleURL:sourceApplication:annotation:). All of that was
+      removed in GoogleSignIn 5.0. Letting CocoaPods grab the latest (7.x/8.x)
+      breaks the Xcode build with "no type GIDSignInDelegate", "property clientID
+      not found", etc. ~> 4.4 keeps Pods on the last 4.x release.
+    -->
+    <iosPod name="GoogleSignIn" version="~> 4.4" bitcodeEnabled="false"
+        minTargetSdk="9.0">
+    </iosPod>
+  </iosPods>
+</dependencies>
